@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+llmc/mini_train.exe
+llmc/mini_train.obj

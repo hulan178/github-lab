@@ -34,6 +34,10 @@ These three are deliberately different kinds of extension:
 
 Each directory has its own README with install/apply instructions and a `.patch` against the upstream commit it was built on.
 
+## Four learning labs
+
+[Four project labs](four-project-labs/) includes an Ollama quiz generator, a Dify evidence gate, a CPU training experiment using llm.c, and a French reading workbook for Koodo Reader. The lab README documents the setup and what was tested.
+
 ## License
 
 MIT for this repository — see [LICENSE](LICENSE). Each subdirectory documents the upstream project whose license also applies to derivative portions (refurb's check is GPL-3.0-only to match upstream).

@@ -1,0 +1,16 @@
+[
+  {"question": "采样率 8192 Hz、2048 点，频率格间距是多少？", "expected": ["S1"]},
+  {"question": "记录时长怎么算？", "expected": ["S1"]},
+  {"question": "302 Hz 为什么会有频谱泄漏？", "expected": ["S2"]},
+  {"question": "Hann 窗降低旁瓣，会付出什么代价？", "expected": ["S3"]},
+  {"question": "单边幅度谱的直流格也乘二吗？", "expected": ["S4"]},
+  {"question": "幅度 0.5 对应多少 dB？", "expected": ["S5"]},
+  {"question": "频率格间距和 Hann 窗的主瓣有什么区别？", "expected": ["S1", "S3"]},
+  {"question": "理想运放的虚短怎么理解？", "expected": []},
+  {"question": "FFT 相位怎么展开？", "expected": []},
+  {"question": "这段记录里滤波器消耗了多少瓦功率？", "expected": []},
+  {"question": "游戏内存泄漏怎么定位？", "expected": []},
+  {"question": "SQLite DB 文件怎么打开？", "expected": []},
+  {"question": "幅度 ０．５ 对应多少 ｄＢ？", "expected": ["S5"]},
+  {"question": "４ Hz 的频点间距是怎么得到的？", "expected": ["S1"]}
+]
