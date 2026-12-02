@@ -46,6 +46,14 @@ These three are deliberately different kinds of extension:
 | [`citty-completions`](citty-completions/) | [unjs/citty](https://github.com/unjs/citty) (1.4k★) | TypeScript | Shell completion generator for bash/zsh/fish | 116 tests pass (109 baseline + 7 new), tsgo clean |
 | [`pysemver`](pysemver/) | [npm/node-semver](https://github.com/npm/node-semver) (5.5k★) | JavaScript → Python | **L4**: a from-scratch Python port of version/range matching | 1258 version/range pairs match node-semver; 15 unit tests |
 
+## Batch 5 — web, network and dates
+
+| Project | Upstream | Language | What I added | Verification |
+|---|---|---|---|---|
+| [`koa-probe`](koa-probe/) | [koajs/koa](https://github.com/koajs/koa) (35.7k★) | JavaScript | **L3**: run a Koa app in-process without a server | 8 tests; full suite 573 passed (565 baseline + 8) |
+| [`ofetch-dedupe`](ofetch-dedupe/) | [unjs/ofetch](https://github.com/unjs/ofetch) (5.4k★) | TypeScript | **L3**: coalesce identical concurrent requests | 8 tests; full suite 36 passed (28 baseline + 8) |
+| [`dayjs-business-days`](dayjs-business-days/) | [iamkun/dayjs](https://github.com/iamkun/dayjs) (48.6k★) | JavaScript | **L2**: `businessDays` plugin (weekdays + holidays) | 12 tests; full suite 804/806 (2 pre-existing environment failures) |
+
 ## Quick start
 
 Each directory has its own README with install/apply instructions and a `.patch` against the upstream commit it was built on.
