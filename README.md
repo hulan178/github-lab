@@ -54,6 +54,14 @@ These three are deliberately different kinds of extension:
 | [`ofetch-dedupe`](ofetch-dedupe/) | [unjs/ofetch](https://github.com/unjs/ofetch) (5.4k★) | TypeScript | **L3**: coalesce identical concurrent requests | 8 tests; full suite 36 passed (28 baseline + 8) |
 | [`dayjs-business-days`](dayjs-business-days/) | [iamkun/dayjs](https://github.com/iamkun/dayjs) (48.6k★) | JavaScript | **L2**: `businessDays` plugin (weekdays + holidays) | 12 tests; full suite 804/806 (2 pre-existing environment failures) |
 
+## Batch 6 — compiler, security, statistics
+
+| Project | Upstream | Language | What I added | Verification |
+|---|---|---|---|---|
+| [`pyexpr`](pyexpr/) | [silentmatt/expr-eval](https://github.com/silentmatt/expr-eval) (1.4k★) | JavaScript → Python | **L4**: a from-scratch Python port of the expression parser/evaluator | 61 expressions match expr-eval; 12 unit tests |
+| [`helmet-audit`](helmet-audit/) | [helmetjs/helmet](https://github.com/helmetjs/helmet) (10.8k★) | TypeScript | **L3**: audit response security headers against Helmet's own defaults | 7 tests; tsc clean |
+| [`d3-trimmed-mean`](d3-trimmed-mean/) | [d3/d3-array](https://github.com/d3/d3-array) (465★) | JavaScript | **L2**: `trimmedMean` statistic | 6 tests; full suite 537 passed |
+
 ## Quick start
 
 Each directory has its own README with install/apply instructions and a `.patch` against the upstream commit it was built on.
