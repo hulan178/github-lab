@@ -38,6 +38,14 @@ These three are deliberately different kinds of extension:
 | [`cerberus-jsonschema`](cerberus-jsonschema/) | [pyeve/cerberus](https://github.com/pyeve/cerberus) (3.3k★) | Python | **L3**: JSON Schema → Cerberus converter | 39 cases agree with the official `jsonschema`; 17 unit tests |
 | [`nanostores-history`](nanostores-history/) | [nanostores/nanostores](https://github.com/nanostores/nanostores) (7.7k★) | TypeScript | **L2**: a `history` store with undo/redo | 84 tests pass (73 baseline + 11 new), oxlint clean |
 
+## Batch 4 — three new domains, two more deep dives
+
+| Project | Upstream | Language | What I added | Verification |
+|---|---|---|---|---|
+| [`lowdb-collection`](lowdb-collection/) | [typicode/lowdb](https://github.com/typicode/lowdb) (22.6k★) | TypeScript | **L3**: a `Collection` query layer | 22 tests pass (13 baseline + 9 new), tsc + eslint clean |
+| [`citty-completions`](citty-completions/) | [unjs/citty](https://github.com/unjs/citty) (1.4k★) | TypeScript | Shell completion generator for bash/zsh/fish | 116 tests pass (109 baseline + 7 new), tsgo clean |
+| [`pysemver`](pysemver/) | [npm/node-semver](https://github.com/npm/node-semver) (5.5k★) | JavaScript → Python | **L4**: a from-scratch Python port of version/range matching | 1258 version/range pairs match node-semver; 15 unit tests |
+
 ## Quick start
 
 Each directory has its own README with install/apply instructions and a `.patch` against the upstream commit it was built on.
