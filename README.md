@@ -30,6 +30,14 @@ These three are deliberately different kinds of extension:
 - **mistune** — parser/renderer split; a renderer is just methods named after token types.
 - **refurb** — AST analysis; checks register by their first parameter's type annotation.
 
+## Batch 3 — depth: one L4, one L3, one L2
+
+| Project | Upstream | Language | What I added | Verification |
+|---|---|---|---|---|
+| [`croner-pycron`](croner-pycron/) | [Hexagon/croner](https://github.com/Hexagon/croner) (2.6k★) | TypeScript → Python | **L4**: a from-scratch Python port of the cron pattern parser | 352 expressions match croner field-by-field; 14 unit tests |
+| [`cerberus-jsonschema`](cerberus-jsonschema/) | [pyeve/cerberus](https://github.com/pyeve/cerberus) (3.3k★) | Python | **L3**: JSON Schema → Cerberus converter | 39 cases agree with the official `jsonschema`; 17 unit tests |
+| [`nanostores-history`](nanostores-history/) | [nanostores/nanostores](https://github.com/nanostores/nanostores) (7.7k★) | TypeScript | **L2**: a `history` store with undo/redo | 84 tests pass (73 baseline + 11 new), oxlint clean |
+
 ## Quick start
 
 Each directory has its own README with install/apply instructions and a `.patch` against the upstream commit it was built on.
